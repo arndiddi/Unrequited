@@ -2,7 +2,7 @@
 
 See who doesn't follow you back on Instagram, privately.
 
-**Live app:** https://follow-return-radar.lovable.app
+**Live app:** https://unrequited.lovable.app
 
 ## What it does
 
@@ -36,8 +36,8 @@ Want to try it first? Click **Try sample data** in the app.
 You need [Bun](https://bun.sh) installed.
 
 ```
-git clone https://github.com/arndiddi/follow-return-radar.git
-cd follow-return-radar
+git clone https://github.com/arndiddi/Unrequited.git
+cd Unrequited
 bun install
 bun run dev
 ```
